@@ -3,5 +3,16 @@
 @layer base {
   body {
     font-family: "Nunito", sans-serif;
+    @apply p-8;
+  }
+  table {
+    @apply w-full text-right;
+  }
+  table tr th {
+    @apply text-green-900 bg-green-100;
+  }
+  table tr th,
+  table tr td {
+    @apply p-2;
   }
 }
